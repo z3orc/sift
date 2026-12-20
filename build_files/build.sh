@@ -20,7 +20,7 @@ dnf5 config-manager setopt vscode-yum.enabled=0
 dnf5 install --enable-repo="vscode-yum" -y code
 
 ### Remove packages
-dnf5 -y remove lutris waydroid fish webapp-manager
+dnf5 -y remove lutris waydroid-nvidia fish webapp-manager
 
 # Use a COPR Example:
 #
