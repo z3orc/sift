@@ -21,7 +21,7 @@ dnf5 install --enable-repo="vscode-yum" -y code
 ### Remove packages
 dnf5 -y remove \
     lutris \
-    waydroid \
+    waydroid-nvidia \
     fish \
     glow \
     gum \
