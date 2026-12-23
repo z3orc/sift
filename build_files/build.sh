@@ -10,7 +10,8 @@ cp -avf "/ctx/system_files"/. /
 # Existing repos
 dnf5 install -y \
     nvim \
-    zsh
+    zsh \
+    google-roboto-fonts
 
 # VSCode
 dnf5 config-manager addrepo --from-repofile="https://packages.microsoft.com/yumrepos/vscode/config.repo"
