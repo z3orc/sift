@@ -11,7 +11,8 @@ cp -avf "/ctx/system_files"/. /
 dnf5 install -y \
     nvim \
     zsh \
-    google-roboto-fonts
+    google-roboto-fonts \
+    papirus-icon-theme
 
 # VSCode
 dnf5 config-manager addrepo --from-repofile="https://packages.microsoft.com/yumrepos/vscode/config.repo"
