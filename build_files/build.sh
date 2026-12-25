@@ -11,7 +11,7 @@ cp -avf "/ctx/system_files"/. /
 dnf5 install -y \
     nvim \
     zsh \
-    google-roboto-fonts \
+    google-roboto-mono-fonts \
     papirus-icon-theme
 
 # VSCode
